@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 172" role="img" aria-labelledby="t">
+  <title id="t">Political Theory North — door logo</title>
+  <!-- Georgian surround -->
+  <path d="M8 60 A52 52 0 0 1 112 60 L112 170 L8 170 Z" fill="#f4efe6" stroke="#141414" stroke-width="2.5"/>
+  <!-- keystone with N for North -->
+  <path d="M52 4 L68 4 L65 20 L55 20 Z" fill="#b8893a" stroke="#141414" stroke-width="1.5"/>
+  <text x="60" y="16.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="11" fill="#141414">N</text>
+  <!-- fanlight -->
+  <path d="M18 60 A42 42 0 0 1 102 60 Z" fill="#141414"/>
+  <g stroke="#f4efe6" stroke-width="2.2" stroke-linecap="round">
+    <line x1="60" y1="60" x2="23.6" y2="39"/>
+    <line x1="60" y1="60" x2="39" y2="23.6"/>
+    <line x1="60" y1="60" x2="60" y2="18"/>
+    <line x1="60" y1="60" x2="81" y2="23.6"/>
+    <line x1="60" y1="60" x2="96.4" y2="39"/>
+  </g>
+  <path d="M48 60 A12 12 0 0 1 72 60 Z" fill="#f4efe6"/>
+  <!-- lintel -->
+  <rect x="14" y="60" width="92" height="6" fill="#f4efe6" stroke="#141414" stroke-width="1.5"/>
+  <!-- door -->
+  <rect x="18" y="66" width="84" height="104" fill="#141414"/>
+  <g fill="none" stroke="#3a3a3a" stroke-width="1.6">
+    <rect x="25" y="72" width="31" height="38"/>
+    <rect x="64" y="72" width="31" height="38"/>
+    <rect x="25" y="118" width="31" height="46"/>
+    <rect x="64" y="118" width="31" height="46"/>
+  </g>
+  <!-- number 10 (also the date: 10 June) -->
+  <text x="60" y="96" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="17" fill="#f4efe6" letter-spacing="0.5">10</text>
+  <!-- knocker -->
+  <circle cx="60" cy="108" r="3" fill="#b8893a"/>
+  <path d="M53.5 110 A6.5 6.5 0 1 0 66.5 110" fill="none" stroke="#b8893a" stroke-width="2.4"/>
+  <!-- letterbox -->
+  <rect x="49" y="133" width="22" height="4.5" rx="1" fill="#b8893a"/>
+  <!-- step -->
+  <rect x="4" y="166" width="112" height="6" fill="#d9cdb4" stroke="#141414" stroke-width="1.5"/>
+</svg>
