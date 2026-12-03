@@ -45,9 +45,15 @@
     <!-- night sky: cross-hatching that thins towards the horizon -->
     <rect width="800" height="470" fill="url(#hatch)" mask="url(#skyMaskA)"/>
     <rect width="800" height="330" fill="url(#hatch2)" mask="url(#skyMaskB)"/>
-    <!-- star -->
-    <g transform="translate(660 92)" fill="#f6f4ef" stroke="#111" stroke-width="1">
-      <path d="M0 -11 L3 -3 L11 0 L3 3 L0 11 L-3 3 L-11 0 L-3 -3 Z"/>
+    <!-- star, with a slow, faint glimmer -->
+    <style>
+      @keyframes glimmer { 0%, 70%, 100% { transform: scale(1); opacity: 0; } 82% { transform: scale(1.5); opacity: .55; } }
+      .glow { transform-box: fill-box; transform-origin: center; animation: glimmer 7s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+    </style>
+    <g transform="translate(660 92)">
+      <circle class="glow" r="14" fill="#f6f4ef"/>
+      <path d="M0 -11 L3 -3 L11 0 L3 3 L0 11 L-3 3 L-11 0 L-3 -3 Z" fill="#f6f4ef" stroke="#111" stroke-width="1"/>
     </g>
 
     <!-- distant hills -->

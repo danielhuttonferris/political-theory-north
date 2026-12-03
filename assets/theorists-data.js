@@ -12,6 +12,8 @@
   - url: their staff profile or personal website. If left out, the name links
     to the institution's page ("dept").
   - role and interests are optional.
+  - People are listed alphabetically by the last word of their name. For a
+    two-word surname, add e.g. sort: "Hutton Ferris" so they file under H.
 */
 window.PTN_INSTITUTIONS = [
   { name: "Durham University",
@@ -43,6 +45,6 @@ window.PTN_INSTITUTIONS = [
       { name: "Graham Long", role: "Senior Lecturer in Politics", interests: "global justice, universalism and relativism, liberal political theory, the UN Sustainable Development Goals", url: "https://www.ncl.ac.uk/gps/staff/profile/grahamlong.html" },
       { name: "Johannes Kniess", role: "Senior Lecturer in Political Philosophy", interests: "health ethics, bioethics, paternalism, liberal neutrality, global justice", url: "https://www.ncl.ac.uk/gps/staff/profile/johanneskniess.html" },
       { name: "Ian O'Flynn", role: "Professor of Political Theory", interests: "deliberative democracy, power-sharing and divided societies, compromise, the public interest", url: "https://www.ncl.ac.uk/gps/staff/profile/ianoflynn.html" },
-      { name: "Daniel Hutton Ferris", role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
+      { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
     ] }
 ];

@@ -123,6 +123,68 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
 .people .role { display: block; font-family: var(--ui); font-size: .9rem; color: var(--muted); }
 .people .interests { display: block; font-size: .95rem; }
 .empty { color: var(--muted); font-style: italic; }
+/* publication titles matched by a search (hidden unless searching) */
+.people .works { margin-top: 8px; padding-left: 10px; border-left: 2px solid var(--accent); }
+.people .works-label { display: block; font-family: var(--ui); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.people .works ul { list-style: none; padding: 0; margin: 2px 0 0; }
+.people .works li { padding: 2px 0; border: 0; font-size: .9rem; line-height: 1.35; }
+.people .works a { color: var(--ink); text-decoration: none; }
+.people .works a:hover { text-decoration: underline; }
+.people .works .year, .people .works .more { color: var(--muted); font-family: var(--ui); font-size: .8rem; }
+.people .works .snippet { display: block; color: var(--muted); font-size: .85rem; font-style: italic; margin-top: 1px; }
+.people mark { background: #f1dccf; color: inherit; padding: 0 1px; }
+
+/* ---------- Small finishing touches ---------- */
+::selection { background: #ecd3c4; color: var(--ink); }
+
+/* text links: the underline darkens and thickens slightly */
+a { transition: color .25s ease, text-decoration-color .25s ease, text-decoration-thickness .25s ease; }
+main a:hover, .site-footer a:hover { text-decoration-thickness: 2px; }
+
+/* main menu: a thin rust line draws in from the left */
+.site-nav a { background: linear-gradient(var(--accent), var(--accent)) left bottom / 0 1px no-repeat; transition: background-size .35s ease, color .25s ease; }
+.site-nav a:hover { background-size: 100% 1px; color: var(--ink); }
+.site-nav a[aria-current] { background-size: 100% 1px; border-bottom-color: transparent; }
+.subnav a { transition: color .25s ease, border-color .25s ease; }
+.subnav a:hover { border-bottom-color: var(--rule); }
+
+/* logo: the rule lengthens and NORTH spreads a little */
+.logo .line, .logo .north { transition: width .5s ease, letter-spacing .5s ease, padding .5s ease; }
+.logo.small:hover .line { width: 44px; }
+.logo.large:hover .line { width: 196px; }
+.logo:hover .north { letter-spacing: .55em; padding-left: .55em; }
+
+/* homepage: content settles in gently on load */
+@keyframes settle { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+.hero > div > * { animation: settle .7s ease both; }
+.hero > div > *:nth-child(2) { animation-delay: .08s; }
+.hero > div > *:nth-child(3) { animation-delay: .16s; }
+.hero > div > *:nth-child(4) { animation-delay: .24s; }
+.hero > div > *:nth-child(5) { animation-delay: .32s; }
+.hero figure { animation: appear 1.6s ease .2s both; overflow: hidden; }
+/* the etching drifts very slightly closer on hover */
+.hero figure img { transition: transform 2.4s cubic-bezier(.2,.6,.2,1); }
+.hero figure:hover img { transform: scale(1.025); }
+
+/* keynote portraits: black and white, warming to colour on hover */
+.portrait { transition: filter .8s ease; }
+.speaker:hover .portrait { filter: grayscale(0); }
+
+/* key dates and people: rows answer the pointer quietly */
+.dates li, .people > li { transition: border-color .3s ease; }
+.dates li:hover, .people > li:hover { border-bottom-color: var(--ink); }
+.dates .d { transition: color .3s ease; }
+.dates li:hover .d { color: var(--accent); }
+.chip { transition: background-color .2s ease, color .2s ease; }
+.chip:hover:not([aria-pressed="true"]) { background: #ebe7de; }
+.filters input[type="search"] { transition: box-shadow .2s ease; }
+.filters input[type="search"]:focus { outline: none; box-shadow: 0 0 0 1px var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .hero figure:hover img { transform: none; }
+}
 
 /* footer */
 .site-footer { border-top: 1px solid var(--ink); padding: 24px 0 40px; font-family: var(--ui); font-size: .9rem; color: var(--muted); }
