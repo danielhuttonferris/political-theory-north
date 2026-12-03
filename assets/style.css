@@ -48,6 +48,8 @@ h3 { font-size: 1.2rem; margin-top: 1.6em; }
 /* ---------- Header ---------- */
 .site-header { border-bottom: 1px solid var(--ink); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+.site-nav { margin-left: auto; }   /* stays on the right even where the header has no logo (homepage) */
+.site-header .wrap { min-height: 81px; } /* same header height with or without the logo */
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 28px; }
 .site-nav a {
   font-family: var(--ui); font-size: .9rem; letter-spacing: .14em; text-transform: uppercase;
@@ -107,6 +109,12 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
 .portrait img + span { display: none; }
 #renzo .portrait img { transform: scale(1.7); transform-origin: 50% 18%; }
 @media (max-width: 560px) { .speaker { grid-template-columns: 1fr; } .portrait { width: 120px; } }
+/* wide screens: the two speakers side by side, photo above text, a thin rule between */
+@media (min-width: 900px) {
+  .speakers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
+  .speakers .speaker { grid-template-columns: 1fr; gap: 24px; align-content: start; }
+  .speakers .speaker + .speaker { margin-top: 0; padding-top: 0; border-top: 0; border-left: 1px solid var(--rule); padding-left: 56px; margin-left: -1px; }
+}
 
 /* people directory */
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 12px; }
