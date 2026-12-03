@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>People · Political Theory North</title>
+  <meta name="description" content="Political theorists and political philosophers at Durham University and Newcastle University.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo small" href="index.html" aria-label="Political Theory North: home"><span class="pt">PT</span><span class="line"></span><span class="north">NORTH</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="conference.html">Conference</a></li>
+        <li><a href="people.html" aria-current="page">People</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow">People</p>
+      <h1>Political theorists in the North East</h1>
+      <p class="lead">Political theorists and political philosophers at Durham University and Newcastle University.</p>
+      <p class="muted">Missing, or something out of date? <a href="mailto:political.theory.north@gmail.com?subject=People%20directory">Email us</a>.</p>
+    </div>
+
+    <div class="filters" role="search">
+      <input id="dir-search" type="search" placeholder="Search by name or topic" aria-label="Search people">
+      <button class="chip" data-inst="All" aria-pressed="true">All</button>
+      <button class="chip" data-inst="Durham University" aria-pressed="false">Durham</button>
+      <button class="chip" data-inst="Newcastle University" aria-pressed="false">Newcastle</button>
+    </div>
+    <p class="count" id="dir-count" aria-live="polite"></p>
+    <div id="directory"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Political Theory North · Durham University · 10–11 June 2027</span>
+    <a href="mailto:political.theory.north@gmail.com">Email us</a>
+  </div>
+</footer>
+<script src="assets/theorists-data.js"></script>
+<script src="assets/theorists.js"></script>
+</body>
+</html>

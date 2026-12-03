@@ -37,9 +37,17 @@ Plain HTML/CSS/JS: no build step, no frameworks. Hosted free on GitHub Pages at
 
 This stops anyone else from claiming your domain on GitHub.
 
-1. Go to **your account or organisation Settings → Pages → Add a domain**, enter
-   `politicaltheorynorth.com`.
-2. GitHub shows a **TXT record** (name like `_github-pages-challenge-YOUR-ACCOUNT`, plus a value).
+This is done in your **account's** settings, not the repository's settings (the repo's
+Settings → Pages only has a "Custom domain" box, no "Add a domain" button).
+
+1. Open the account-level Pages settings:
+   - personal account: <https://github.com/settings/pages>
+     (or profile picture, top right → **Settings** → left sidebar, under *Code, planning, and automation* → **Pages**)
+   - organisation: `https://github.com/organizations/YOUR-ORG/settings/pages`
+     (or the organisation's page → **Settings** tab → left sidebar → **Pages**)
+   Click **Add a domain**, enter `politicaltheorynorth.com`, click **Add domain**.
+2. GitHub then shows a **TXT record** on screen: a DNS record, not a file. It has a name like
+   `_github-pages-challenge-YOUR-ACCOUNT` and a long value. Copy both.
 3. Add that TXT record in Cloudflare (next section, step 3), then click **Verify** on GitHub.
 
 ## 3. Point the domain at GitHub in Cloudflare
@@ -97,19 +105,19 @@ Changes go live in about a minute.
 
 | What | Where |
 |------|-------|
-| Home page | `index.html` |
-| Call for papers (draft text, deadline) | `call-for-papers.html` |
-| Keynote bios / photos | `keynotes.html` (to add a photo, upload it to `assets/` and swap the initials in the `.portrait` box for an `<img>`) |
-| Programme &amp; registration | `programme.html` |
-| About / aims | `about.html` |
-| **Theorists directory** | `assets/theorists-data.js`, with instructions at the top of the file |
+| Home | `index.html` |
+| Conference overview (venue, registration, key dates) | `conference.html` |
+| Call for papers | `call-for-papers.html` |
+| Keynote bios / photos | `keynotes.html` |
+| **People directory** | `assets/theorists-data.js`, with instructions at the top of the file |
 | Colours and fonts | `assets/style.css` (the variables at the top) |
-| Logo | `assets/door.svg` (icon), `assets/logo-lockup.svg` (full logo for slides/posters) |
-| Durham illustration | `assets/durham-skyline.svg` |
+| Logo | built in HTML/CSS (`.logo` in `style.css`); browser-tab icon is `assets/favicon.svg` |
+| Angel of the North illustration | `assets/angel.svg` |
 
-The header and footer are repeated in every page. If you change a menu item, change it in all six HTML files.
+The menu has three items (Home, Conference, People). Conference has a second row of
+links (Overview, Call for Papers, Keynotes). The header and footer are repeated in every
+page, so if you change a menu item, change it in all five HTML pages.
 
 ### Things still marked TBC
-Search the files for `TBC` to find placeholders: CFP deadline, room,
-keynote titles. Please also check the
-keynote bios with the speakers before launch.
+Search the files for `TBC` to find placeholders: room, paper format, keynote titles.
+Please also check the keynote bios with the speakers before launch.
