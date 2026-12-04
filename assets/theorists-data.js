@@ -12,6 +12,8 @@
   - url: their staff profile or personal website. If left out, the name links
     to the institution's page ("dept").
   - role and interests are optional.
+  - organiser: true lists the person under "Organisers" at the top of the page
+    instead of under their university.
   - People are listed alphabetically by the last word of their name. For a
     two-word surname, add e.g. sort: "Hutton Ferris" so they file under H.
 */
@@ -21,16 +23,13 @@ window.PTN_INSTITUTIONS = [
     people: [
       { name: "Christopher Finlay", role: "Professor in Political Theory", interests: "Enlightenment and republican political thought, ethics of violence and armed conflict, just war theory, Arendt", url: "https://www.durham.ac.uk/staff/christopher-j-finlay/" },
       { name: "Maria Dimova-Cookson", role: "Professor in Political Theory", interests: "liberty, positive and negative freedom, T.H. Green, meritocracy", url: "https://www.durham.ac.uk/staff/maria-dimova-cookson/" },
-      { name: "Jan Kandiyali", role: "Associate Professor in Political Theory; Director, Centre for Political Thought", interests: "Marx, social and political philosophy, work", url: "https://www.durham.ac.uk/staff/jan-kandiyali/" },
+      { name: "Jan Kandiyali", organiser: true, role: "Associate Professor in Political Theory; Director, Centre for Political Thought", interests: "Marx, social and political philosophy, work", url: "https://www.durham.ac.uk/staff/jan-kandiyali/" },
       { name: "Jessica Begon", role: "Associate Professor in Political Theory", interests: "disability and justice, paternalism, the capability approach, epistemic injustice", url: "https://www.durham.ac.uk/staff/jessica-e-begon/" },
       { name: "Brian Carey", role: "Associate Professor in Political Theory", interests: "political feasibility, non-ideal theory, public reason, linguistic justice", url: "https://www.durham.ac.uk/staff/brian-carey/" },
       { name: "Elizabeth Kahn", role: "Associate Professor in Political Theory", interests: "structural injustice, protest and civil resistance, activist legitimacy, aggregative harm", url: "https://www.durham.ac.uk/staff/elizabeth-kahn/" },
       { name: "Lewis Mates", role: "Associate Professor in Political Theory", interests: "history of political thought, ideologies, democratic theory, labour and working-class history", url: "https://www.durham.ac.uk/staff/lewis-mates/" },
-      { name: "Adam Lovett", role: "Assistant Professor in Political Theory", interests: "democratic theory, democratic failure, equality and political authority", url: "https://www.durham.ac.uk/staff/adam-lovett/" },
-      { name: "Kevin Miller", role: "Assistant Professor in Political Theory", url: "https://www.durham.ac.uk/staff/kevin-miller/" },
-      { name: "Sebastien Bishop", role: "Teaching Fellow in Political Theory", interests: "free speech, emotional expression, consent", url: "https://www.durham.ac.uk/staff/sebastien-bishop/" },
-      { name: "Thom Brooks", role: "Professor of Law and Government, Durham Law School", interests: "punishment, citizenship and immigration, global justice, human rights, jurisprudence and political philosophy", url: "https://www.durham.ac.uk/staff/thom-brooks/" },
-      { name: "Gerald Moore", role: "Professor, School of Modern Languages and Cultures; Associate, Department of Philosophy", interests: "continental political philosophy, post-Marxist political theory", url: "https://www.durham.ac.uk/staff/gerald-moore/" }
+      { name: "Adam Lovett", organiser: true, role: "Assistant Professor in Political Theory", interests: "democratic theory, democratic failure, equality and political authority", url: "https://www.durham.ac.uk/staff/adam-lovett/" },
+      { name: "Sebastien Bishop", role: "Teaching Fellow in Political Theory", interests: "free speech, emotional expression, consent", url: "https://www.durham.ac.uk/staff/sebastien-bishop/" }
     ] },
   { name: "Newcastle University",
     dept: "https://www.ncl.ac.uk/gps/research/politics-research/political-theory/",
@@ -43,8 +42,8 @@ window.PTN_INSTITUTIONS = [
       { name: "Andrew Walton", role: "Senior Lecturer in Political Philosophy; Co-convenor, Political Theory cluster", interests: "economic ethics, justice in housing policy, trade justice, moral analysis in public policy", url: "https://www.ncl.ac.uk/gps/staff/profile/andrewwalton.html" },
       { name: "Nicola Mulkeen", role: "Lecturer in Political Philosophy; Co-convenor, Political Theory cluster", interests: "justice, equality, exploitation, intergenerational justice, basic income", url: "https://www.ncl.ac.uk/gps/staff/profile/nicolamulkeen.html" },
       { name: "Graham Long", role: "Senior Lecturer in Politics", interests: "global justice, universalism and relativism, liberal political theory, the UN Sustainable Development Goals", url: "https://www.ncl.ac.uk/gps/staff/profile/grahamlong.html" },
-      { name: "Johannes Kniess", role: "Senior Lecturer in Political Philosophy", interests: "health ethics, bioethics, paternalism, liberal neutrality, global justice", url: "https://www.ncl.ac.uk/gps/staff/profile/johanneskniess.html" },
+      { name: "Johannes Kniess", organiser: true, role: "Senior Lecturer in Political Philosophy", interests: "health ethics, bioethics, paternalism, liberal neutrality, global justice", url: "https://www.ncl.ac.uk/gps/staff/profile/johanneskniess.html" },
       { name: "Ian O'Flynn", role: "Professor of Political Theory", interests: "deliberative democracy, power-sharing and divided societies, compromise, the public interest", url: "https://www.ncl.ac.uk/gps/staff/profile/ianoflynn.html" },
-      { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
+      { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", organiser: true, role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
     ] }
 ];

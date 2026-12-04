@@ -66,27 +66,39 @@
     var works = window.PTN_WORKS || {};
     var html = '', n = 0, viaWorks = 0;
 
-    data.forEach(function (i) {
+    // Groups: the organisers first (from every university), then each university's other members
+    var groups = [{ title: 'Organisers', rows: [] }];
+    data.forEach(function (i) { groups.push({ title: i.name, dept: i.dept, rows: [] }); });
+
+    data.forEach(function (i, k) {
       if (inst !== 'All' && i.name !== inst) return;
-      var rows = [];
       (i.people || []).forEach(function (p) {
-        if (!terms.length) { rows.push({ p: p, hits: [] }); return; }
-        var direct = hasAll([p.name, p.role, p.interests].join(' '), terms);
+        var target = p.organiser ? groups[0] : groups[k + 1];
+        if (!terms.length) { target.rows.push({ p: p, i: i, hits: [] }); return; }
+        var direct = hasAll([p.name, p.role, p.interests, p.organiser ? 'organiser' : ''].join(' '), terms);
         // a publication matches if all terms appear in its title + abstract; title matches first
         var hits = (works[p.name] || []).filter(function (w) { return hasAll(w.t + ' ' + (w.a || ''), terms); })
           .map(function (w) { return { w: w, inTitle: hasAll(w.t, terms) }; })
           .sort(function (a, b) { return (b.inTitle - a.inTitle) || ((b.w.y || 0) - (a.w.y || 0)); });
-        if (direct || hits.length) rows.push({ p: p, hits: hits, direct: direct });
+        if (direct || hits.length) target.rows.push({ p: p, i: i, hits: hits, direct: direct });
       });
+    });
+
+    groups.forEach(function (g) {
+      var rows = g.rows;
       if (!rows.length) return;
       rows.sort(function (a, b) { return surname(a.p).localeCompare(surname(b.p)); });
       n += rows.length;
+      var isOrg = !g.dept;
 
-      html += '<section class="inst"><h2><a href="' + esc(safeUrl(i.dept)) + '" rel="noopener">' + esc(i.name) + '</a></h2><ul class="people">' +
+      html += '<section class="inst' + (isOrg ? ' organisers' : '') + '"><h2>' +
+        (isOrg ? esc(g.title) : '<a href="' + esc(safeUrl(g.dept)) + '" rel="noopener">' + esc(g.title) + '</a>') +
+        '</h2><ul class="people">' +
         rows.map(function (r) {
-          var p = r.p;
+          var p = r.p, i = r.i;
           if (!r.direct) viaWorks++;
           var li = '<li><a class="name" href="' + esc(safeUrl(p.url || i.dept)) + '" rel="noopener">' + esc(p.name) + '</a>' +
+            (isOrg ? '<span class="role">' + esc(i.name) + '</span>' : '') +
             (p.role ? '<span class="role">' + esc(p.role) + '</span>' : '') +
             (p.interests ? '<span class="interests">' + esc(p.interests) + '</span>' : '');
           if (r.hits.length) {
