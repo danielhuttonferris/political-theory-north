@@ -87,9 +87,12 @@
     groups.forEach(function (g) {
       var rows = g.rows;
       if (!rows.length) return;
-      rows.sort(function (a, b) { return surname(a.p).localeCompare(surname(b.p)); });
-      n += rows.length;
       var isOrg = !g.dept;
+      // organisers: by university (in the order of theorists-data.js), then surname; others: by surname
+      rows.sort(function (a, b) {
+        return (isOrg ? data.indexOf(a.i) - data.indexOf(b.i) : 0) || surname(a.p).localeCompare(surname(b.p));
+      });
+      n += rows.length;
 
       html += '<section class="inst' + (isOrg ? ' organisers' : '') + '"><h2>' +
         (isOrg ? esc(g.title) : '<a href="' + esc(safeUrl(g.dept)) + '" rel="noopener">' + esc(g.title) + '</a>') +
