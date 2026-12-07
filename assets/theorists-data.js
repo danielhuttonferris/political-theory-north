@@ -48,6 +48,6 @@ window.PTN_INSTITUTIONS = [
       { name: "Isa Trifan", role: "Lecturer in Political Philosophy", interests: "fairness and fair play, the rights of parents and children, the costs of children, values underpinning public policy", url: "people/isa-trifan.html" },
       { name: "David Rischel", role: "Postdoctoral Researcher", interests: "territory, land and property, democracy, affective polarisation, distributive justice", url: "people/david-rischel.html" },
       { name: "Jaeim Park", role: "Postdoctoral Researcher", interests: "ecofeminist political economy, republican political theory, care ethics, degrowth", url: "people/jaeim-park.html" },
-      { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", organiser: true, role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
+      { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", organiser: true, role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://danielhuttonferris.com/" }
     ] }
 ];
