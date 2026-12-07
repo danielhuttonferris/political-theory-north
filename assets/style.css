@@ -111,6 +111,12 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
 .portrait img + span { display: none; }
 #renzo .portrait img { transform: scale(1.7); transform-origin: 50% 18%; }
 @media (max-width: 560px) { .speaker { grid-template-columns: 1fr; } .portrait { width: 120px; } }
+/* profile pages (people/*.html) */
+.speaker h1 { margin-bottom: .1em; }
+.back { font-family: var(--ui); font-size: .95rem; margin: 0 0 28px; }
+.pubs { list-style: none; padding: 0; margin: 0 0 1.5em; border-top: 1px solid var(--rule); }
+.pubs li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.pubs .venue { display: block; font-family: var(--ui); font-size: .9rem; color: var(--muted); }
 /* wide screens: the two speakers side by side, photo above text, a thin rule between */
 @media (min-width: 900px) {
   .speakers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }

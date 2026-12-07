@@ -112,7 +112,7 @@ Changes go live in about a minute.
 | **People directory** | `assets/theorists-data.js`, with instructions at the top of the file |
 | Colours and fonts | `assets/style.css` (the variables at the top) |
 | Logo | built in HTML/CSS (`.logo` in `style.css`); browser-tab icon is `assets/favicon.svg` |
-| Angel of the North illustration | `assets/angel.svg` |
+| Angel of the North photo (homepage) | `assets/angel-of-the-north.jpg` |
 
 The menu has three items (Home, Conference, People). Conference has a second row of
 links (Overview, Call for Papers, Keynotes). The header and footer are repeated in every

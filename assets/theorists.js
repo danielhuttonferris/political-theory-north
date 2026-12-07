@@ -17,7 +17,8 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : '#'; }
+  // web links, or this site's own profile pages (people/name.html)
+  function safeUrl(u) { return /^https?:\/\//i.test(u || '') || /^people\/[a-z0-9-]+\.html$/.test(u || '') ? u : '#'; }
   // Alphabetical by surname: the last word of the name, or "sort" if given in the data
   function surname(p) { return (p.sort || p.name.split(' ').pop() + ' ' + p.name).toLowerCase(); }
   // lower-case and strip accents, so "Ranciere" finds "Rancière"

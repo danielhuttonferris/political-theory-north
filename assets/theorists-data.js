@@ -10,7 +10,8 @@
     { name: "Jane Smith", role: "Lecturer in Political Theory", interests: "democracy, legitimacy", url: "https://..." },
 
   - url: their staff profile or personal website. If left out, the name links
-    to the institution's page ("dept").
+    to the institution's page ("dept"). For people with no institutional page,
+    there is a short profile page in the "people" folder (e.g. people/isa-trifan.html).
   - role and interests are optional.
   - organiser: true lists the person under "Organisers" at the top of the page
     instead of under their university.
@@ -44,6 +45,9 @@ window.PTN_INSTITUTIONS = [
       { name: "Graham Long", role: "Senior Lecturer in Politics", interests: "global justice, universalism and relativism, liberal political theory, the UN Sustainable Development Goals", url: "https://www.ncl.ac.uk/gps/staff/profile/grahamlong.html" },
       { name: "Johannes Kniess", organiser: true, role: "Senior Lecturer in Political Philosophy", interests: "health ethics, bioethics, paternalism, liberal neutrality, global justice", url: "https://www.ncl.ac.uk/gps/staff/profile/johanneskniess.html" },
       { name: "Ian O'Flynn", role: "Professor of Political Theory", interests: "deliberative democracy, power-sharing and divided societies, compromise, the public interest", url: "https://www.ncl.ac.uk/gps/staff/profile/ianoflynn.html" },
+      { name: "Isa Trifan", role: "Lecturer in Political Philosophy", interests: "fairness and fair play, the rights of parents and children, the costs of children, values underpinning public policy", url: "people/isa-trifan.html" },
+      { name: "David Rischel", role: "Postdoctoral Researcher", interests: "territory, land and property, democracy, affective polarisation, distributive justice", url: "people/david-rischel.html" },
+      { name: "Jaeim Park", role: "Postdoctoral Researcher", interests: "ecofeminist political economy, republican political theory, care ethics, degrowth", url: "people/jaeim-park.html" },
       { name: "Daniel Hutton Ferris", sort: "Hutton Ferris", organiser: true, role: "Lecturer in Political Theory and Philosophy", interests: "democratic theory, random selection and lottocracy, history of political thought, comparative political theory", url: "https://www.ncl.ac.uk/gps/staff/profile/danielhuttonferris.html" }
     ] }
 ];
