@@ -30,7 +30,8 @@ window.PTN_INSTITUTIONS = [
       { name: "Elizabeth Kahn", role: "Associate Professor in Political Theory", interests: "structural injustice, protest and civil resistance, activist legitimacy, aggregative harm", url: "https://www.durham.ac.uk/staff/elizabeth-kahn/" },
       { name: "Lewis Mates", role: "Associate Professor in Political Theory", interests: "history of political thought, ideologies, democratic theory, labour and working-class history", url: "https://www.durham.ac.uk/staff/lewis-mates/" },
       { name: "Adam Lovett", organiser: true, role: "Assistant Professor in Political Theory", interests: "democratic theory, democratic failure, equality and political authority", url: "https://www.durham.ac.uk/staff/adam-lovett/" },
-      { name: "Sebastien Bishop", role: "Teaching Fellow in Political Theory", interests: "free speech, emotional expression, consent", url: "https://www.durham.ac.uk/staff/sebastien-bishop/" }
+      { name: "Sebastien Bishop", role: "Teaching Fellow in Political Theory", interests: "free speech, emotional expression, consent", url: "https://www.durham.ac.uk/staff/sebastien-bishop/" },
+      { name: "Iason Papaioannou-Turner", role: "Teaching Fellow in Political Theory", interests: "philosophy of labour markets, philosophy of childhood and education, theories of flourishing, algorithmic management and work", url: "https://www.durham.ac.uk/staff/iason-papaioannou-turner/" }
     ] },
   { name: "Newcastle University",
     dept: "https://www.ncl.ac.uk/gps/research/politics-research/political-theory/",
